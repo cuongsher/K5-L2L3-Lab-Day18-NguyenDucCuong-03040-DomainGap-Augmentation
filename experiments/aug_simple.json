@@ -1,0 +1,19 @@
+{
+  "note": "So với real_only, chỉ thêm augmentation đơn giản (màu, lật, dịch, thu phóng) vì 30 ảnh thật dễ bị học thuộc.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "fliplr": 0.5,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

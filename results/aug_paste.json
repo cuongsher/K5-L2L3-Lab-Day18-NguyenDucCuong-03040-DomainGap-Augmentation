@@ -1,0 +1,91 @@
+{
+  "name": "aug_paste",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với aug_simple, chỉ thêm một bản sao mỗi ảnh thật có dán người và ô tô cỡ nhỏ từ simulator, vì tập train chỉ có 16 người.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 4,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 523,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 16,
+        "fp": 25,
+        "ap50": 37.3,
+        "recall": 55.2,
+        "precision": 39.0
+      },
+      "car": {
+        "support": 104,
+        "tp": 72,
+        "fp": 22,
+        "ap50": 73.8,
+        "recall": 69.2,
+        "precision": 76.6
+      },
+      "all": {
+        "support": 133,
+        "tp": 88,
+        "fp": 47,
+        "ap50": 55.5,
+        "recall": 66.2,
+        "precision": 65.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 9,
+        "ap50": 97.7,
+        "recall": 95.5,
+        "precision": 70.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 11,
+        "ap50": 98.8,
+        "recall": 97.9,
+        "precision": 81.0
+      }
+    }
+  }
+}

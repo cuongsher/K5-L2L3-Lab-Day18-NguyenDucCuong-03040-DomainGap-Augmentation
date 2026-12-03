@@ -1,0 +1,86 @@
+{
+  "name": "aug_640",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với aug_simple, chỉ tăng imgsz từ 480 lên 640: người trong ảnh thật cao trung vị khoảng 31 pixel nên cần nhiều điểm ảnh hơn.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 748,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 12,
+        "fp": 16,
+        "ap50": 36.7,
+        "recall": 41.4,
+        "precision": 42.9
+      },
+      "car": {
+        "support": 104,
+        "tp": 74,
+        "fp": 15,
+        "ap50": 75.5,
+        "recall": 71.2,
+        "precision": 83.1
+      },
+      "all": {
+        "support": 133,
+        "tp": 86,
+        "fp": 31,
+        "ap50": 56.1,
+        "recall": 64.7,
+        "precision": 73.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 7,
+        "fp": 4,
+        "ap50": 60.9,
+        "recall": 26.9,
+        "precision": 63.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 5,
+        "ap50": 98.1,
+        "recall": 95.5,
+        "precision": 80.8
+      },
+      "all": {
+        "support": 48,
+        "tp": 28,
+        "fp": 9,
+        "ap50": 79.5,
+        "recall": 58.3,
+        "precision": 75.7
+      }
+    }
+  }
+}

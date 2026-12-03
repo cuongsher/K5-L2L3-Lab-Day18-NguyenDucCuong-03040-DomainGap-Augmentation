@@ -1,0 +1,14 @@
+{
+  "note": "So với mix50, chỉ tăng số ảnh mô phỏng từ 50 lên 100 để xem nhiều synth hơn có còn giúp ảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "min_car": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,19 @@
+{
+  "note": "So với aug_simple, chỉ tăng imgsz từ 480 lên 640: người trong ảnh thật cao trung vị khoảng 31 pixel nên cần nhiều điểm ảnh hơn.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "fliplr": 0.5,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

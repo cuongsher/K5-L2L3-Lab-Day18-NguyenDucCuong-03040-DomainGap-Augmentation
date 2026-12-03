@@ -1,0 +1,86 @@
+{
+  "name": "aug_simple",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với real_only, chỉ thêm augmentation đơn giản (màu, lật, dịch, thu phóng) vì 30 ảnh thật dễ bị học thuộc.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 601,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 10,
+        "fp": 22,
+        "ap50": 26.0,
+        "recall": 34.5,
+        "precision": 31.2
+      },
+      "car": {
+        "support": 104,
+        "tp": 68,
+        "fp": 21,
+        "ap50": 73.8,
+        "recall": 65.4,
+        "precision": 76.4
+      },
+      "all": {
+        "support": 133,
+        "tp": 78,
+        "fp": 43,
+        "ap50": 49.9,
+        "recall": 58.6,
+        "precision": 64.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 14,
+        "fp": 3,
+        "ap50": 77.8,
+        "recall": 53.8,
+        "precision": 82.4
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 8,
+        "ap50": 90.4,
+        "recall": 95.5,
+        "precision": 72.4
+      },
+      "all": {
+        "support": 48,
+        "tp": 35,
+        "fp": 11,
+        "ap50": 84.1,
+        "recall": 72.9,
+        "precision": 76.1
+      }
+    }
+  }
+}

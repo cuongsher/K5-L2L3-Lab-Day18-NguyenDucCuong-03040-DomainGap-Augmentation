@@ -1,0 +1,24 @@
+{
+  "note": "So với aug_simple, chỉ thêm một bản sao mỗi ảnh thật có dán người và ô tô cỡ nhỏ từ simulator, vì tập train chỉ có 16 người.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "fliplr": 0.5,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 4,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

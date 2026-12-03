@@ -1,0 +1,91 @@
+{
+  "name": "combo_640",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với aug_paste, chỉ tăng imgsz lên 640: hai thay đổi có ích riêng lẻ có cộng dồn được không.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 4,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 1408,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 14,
+        "fp": 20,
+        "ap50": 46.8,
+        "recall": 48.3,
+        "precision": 41.2
+      },
+      "car": {
+        "support": 104,
+        "tp": 78,
+        "fp": 17,
+        "ap50": 79.4,
+        "recall": 75.0,
+        "precision": 82.1
+      },
+      "all": {
+        "support": 133,
+        "tp": 92,
+        "fp": 37,
+        "ap50": 63.1,
+        "recall": 69.2,
+        "precision": 71.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 9,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 71.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 11,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 81.4
+      }
+    }
+  }
+}

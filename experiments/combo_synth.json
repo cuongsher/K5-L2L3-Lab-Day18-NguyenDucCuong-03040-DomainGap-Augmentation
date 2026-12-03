@@ -1,0 +1,26 @@
+{
+  "note": "So với combo_640, chỉ thêm 100 ảnh mô phỏng ban ngày có ô tô: sau khi đã dán vật thể thì cả ảnh synth còn giúp không.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "min_car": 1
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "fliplr": 0.5,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 4,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

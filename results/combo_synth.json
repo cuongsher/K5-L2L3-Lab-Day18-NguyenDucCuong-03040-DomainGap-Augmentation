@@ -1,0 +1,93 @@
+{
+  "name": "combo_synth",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với combo_640, chỉ thêm 100 ảnh mô phỏng ban ngày có ô tô: sau khi đã dán vật thể thì cả ảnh synth còn giúp không.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "min_car": 1
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 4,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 1286,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 17,
+        "fp": 20,
+        "ap50": 59.3,
+        "recall": 58.6,
+        "precision": 45.9
+      },
+      "car": {
+        "support": 104,
+        "tp": 77,
+        "fp": 13,
+        "ap50": 82.2,
+        "recall": 74.0,
+        "precision": 85.6
+      },
+      "all": {
+        "support": 133,
+        "tp": 94,
+        "fp": 33,
+        "ap50": 70.8,
+        "recall": 70.7,
+        "precision": 74.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

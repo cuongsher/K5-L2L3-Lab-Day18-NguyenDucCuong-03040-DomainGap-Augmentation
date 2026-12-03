@@ -1,0 +1,87 @@
+{
+  "name": "aug_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "So với aug_simple, chỉ thêm mosaic: ghép 4 ảnh làm vật nhỏ đi và đa dạng hơn, hợp với ảnh thật nhiều vật nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "fliplr": 0.5,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 1
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 506,
+  "labels": "de0cf03754c1",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 11,
+        "fp": 20,
+        "ap50": 23.2,
+        "recall": 37.9,
+        "precision": 35.5
+      },
+      "car": {
+        "support": 104,
+        "tp": 71,
+        "fp": 18,
+        "ap50": 75.9,
+        "recall": 68.3,
+        "precision": 79.8
+      },
+      "all": {
+        "support": 133,
+        "tp": 82,
+        "fp": 38,
+        "ap50": 49.6,
+        "recall": 61.7,
+        "precision": 68.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 10,
+        "fp": 2,
+        "ap50": 64.4,
+        "recall": 38.5,
+        "precision": 83.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 9,
+        "ap50": 98.5,
+        "recall": 95.5,
+        "precision": 70.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 31,
+        "fp": 11,
+        "ap50": 81.5,
+        "recall": 64.6,
+        "precision": 73.8
+      }
+    }
+  }
+}

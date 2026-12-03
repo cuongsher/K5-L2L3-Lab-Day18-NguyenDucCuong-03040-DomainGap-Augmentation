@@ -1,0 +1,14 @@
+{
+  "note": "So với real_only, thêm 50 ảnh mô phỏng ban ngày có ô tô: thêm người đi bộ cho tập train vốn rất ít person.",
+  "real": 1,
+  "synth": {
+    "count": 50,
+    "night": 0,
+    "min_car": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

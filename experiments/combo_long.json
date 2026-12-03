@@ -1,0 +1,24 @@
+{
+  "note": "So với combo_640, chỉ tăng iterations từ 400 lên 800: augmentation mạnh có thể cần train lâu hơn.",
+  "real": 1,
+  "synth": {
+    "count": 0
+  },
+  "augment": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "fliplr": 0.5,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 4,
+    "paste_car": 2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}
