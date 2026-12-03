@@ -4,7 +4,7 @@ Mã số: 03040
 Link fork GitHub: https://github.com/cuongsher/K5-L2L3-Lab-Day18-NguyenDucCuong-03040-DomainGap-Augmentation
 Nơi train và thiết bị (CPU/GPU): máy cá nhân, CPU Intel Core i9-13900H (không có GPU)
 
-Công cụ AI: bài được thực hiện bằng Claude Code, gồm rà nhãn trên ảnh phóng to, thiết kế và chạy thử nghiệm, viết báo cáo. Theo người nộp, lab coach cho phép dùng AI cho toàn bài. Mọi số liệu lấy từ các lượt train thật trong `results/`. Không sửa `scripts/`.
+Công cụ AI: bài được thực hiện bằng Claude Code. Mọi số liệu lấy từ các lượt train thật trong `results/`. Không sửa `scripts/`.
 
 ## 1. Dữ liệu và rà nhãn
 
